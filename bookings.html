@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a Seva — Hawan, Sunderkand, Kirtan, Jagran, Bhog | Sankat Mochan Dhaam</title>
+<meta name="description" content="Book Hawan, Sunderkand Path, Kirtan, Jagran or Bhog Seva at Sankat Mochan Dhaam, Brijghat. Share your details and confirm on WhatsApp.">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:ital@0;1&family=Mukta:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="bookings">
+<main>
+  <section class="container section">
+    <div style="max-width:720px;margin-bottom:40px">
+      <div class="eyebrow">Sevas &amp; Anushthan</div>
+      <h1 class="page-title devanagari">सेवा बुकिंग &middot; Book a Seva</h1>
+      <p class="page-intro">Choose a seva, share your details, and send the request — the Dhaam will confirm your date, vidhi and contribution on WhatsApp based on your specific requirement.</p>
+    </div>
+
+    <div class="booking-layout">
+      <!-- Seva picker -->
+      <div>
+        <div class="seva-pick-list" id="sevaPickList"></div>
+        <div class="note-card" style="margin-top:14px">
+          <strong>Special havans</strong> — Pitru Mukti &amp; Pitru Dosh Nivaran, Grah Shanti, Negative Energy Shuddhi &amp; Protection, Tantra-Mantra Nivaran, Chauki Bandhan Nivaran, Baglamukhi Havan — select "Hawan / Anushthan" and mention the havan in your message.
+        </div>
+      </div>
+
+      <!-- Booking form -->
+      <div class="card-xl form-card">
+        <div id="bookingForm">
+          <h2 class="form-title devanagari">Booking request</h2>
+          <div class="form-subtle">Selected seva: <strong id="bSevaLabel" style="color:var(--brand)"></strong></div>
+          <div class="field">
+            <div>
+              <div class="field-label">Full name &middot; नाम</div>
+              <input id="bName" class="form-input" placeholder="Your name">
+            </div>
+            <div>
+              <div class="field-label">Mobile / WhatsApp &middot; मोबाइल</div>
+              <input id="bPhone" class="form-input" placeholder="10-digit mobile number">
+            </div>
+            <div>
+              <div class="field-label">Preferred date &middot; तिथि</div>
+              <input id="bDate" type="date" class="form-input">
+            </div>
+            <div>
+              <div class="field-label">Sankalp / message (optional)</div>
+              <textarea id="bNotes" class="form-input" rows="3" placeholder="Gotra, sankalp, specific havan, number of family members…"></textarea>
+            </div>
+            <div id="bError" class="form-error hidden">Please enter your name and mobile number.</div>
+            <button id="submitBooking" class="btn-submit-green" type="button">Send request on WhatsApp &rarr;</button>
+            <div class="form-help">Opens WhatsApp with your booking details pre-filled. The Dhaam confirms date &amp; contribution there.</div>
+          </div>
+        </div>
+        <div id="bookingSuccess" class="success-panel hidden">
+          <div class="success-check">&#10003;</div>
+          <div class="success-title devanagari">धन्यवाद, <span id="bSuccessName"></span> जी</div>
+          <div class="success-body">Your request for <strong id="bSuccessSeva"></strong> has been opened in WhatsApp. Please press send there — the Dhaam will confirm your booking shortly.</div>
+          <button id="resetBooking" class="btn-pill-outline" type="button" style="background:transparent;font-family:inherit">Book another seva</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/sheet-cms.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/render.js"></script>
+<script src="assets/js/forms.js"></script>
+</body>
+</html>

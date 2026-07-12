@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donate &middot; दान | Sankat Mochan Dhaam, Brijghat</title>
+<meta name="description" content="Support the daily seva, annadaan-bhandara and welfare initiatives of Sankatmochan Dham Trust, Brijghat. Donate via UPI or bank transfer.">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:ital@0;1&family=Mukta:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="donate">
+<main>
+  <section class="container-wide section">
+    <div style="max-width:680px;margin-bottom:38px">
+      <div class="eyebrow">Daan &amp; Seva</div>
+      <h1 class="page-title devanagari">दान &middot; Donations</h1>
+      <p class="page-intro">Your daan supports the daily seva of Shri Balaji Maharaj, annadaan-bhandara, and the Trust's welfare initiatives. Every offering, however small, is received with gratitude.</p>
+    </div>
+
+    <div class="donate-layout">
+      <div class="card-xl">
+        <div id="donationForm">
+          <div class="field-label" style="margin-bottom:10px">Choose an amount &middot; राशि चुनें</div>
+          <div class="preset-row" id="presetRow"></div>
+          <div class="field">
+            <div>
+              <div class="field-label">Custom amount (₹)</div>
+              <input id="dCustom" class="form-input" placeholder="Any amount, as per shraddha">
+            </div>
+            <div>
+              <div class="field-label">Purpose &middot; उद्देश्य</div>
+              <select id="dPurpose" class="form-input">
+                <option value="General Seva">General Seva &middot; सामान्य सेवा</option>
+                <option value="Annadaan / Bhandara">Annadaan / Bhandara &middot; अन्नदान</option>
+                <option value="Mandir Seva & Nirman">Mandir Seva &amp; Nirman &middot; मंदिर सेवा</option>
+                <option value="Gau Seva">Gau Seva &middot; गौ सेवा</option>
+              </select>
+            </div>
+            <div>
+              <div class="field-label">Full name &middot; नाम</div>
+              <input id="dName" class="form-input" placeholder="Your name">
+            </div>
+            <div>
+              <div class="field-label">Mobile / WhatsApp &middot; मोबाइल</div>
+              <input id="dPhone" class="form-input" placeholder="10-digit mobile number">
+            </div>
+            <div id="dError" class="form-error hidden">Please enter your name and mobile number.</div>
+            <button id="submitDonation" class="btn-submit-brand" type="button">Confirm donation of <span id="donateAmountLabel"></span> on WhatsApp &rarr;</button>
+            <div class="form-help">Pay via the UPI details alongside, then send confirmation — a receipt is shared on WhatsApp.</div>
+          </div>
+        </div>
+        <div id="donationSuccess" class="success-panel hidden" style="padding:26px 6px">
+          <div class="success-check" style="background:var(--amber-bg);color:var(--brand)">
+            <span class="devanagari" style="font-size:22px">श्री</span>
+          </div>
+          <div class="success-title devanagari">धन्यवाद, <span id="dSuccessName"></span> जी</div>
+          <div class="success-body">Your donation intent of <strong id="dSuccessAmt"></strong> for <strong id="dSuccessPurpose"></strong> has been opened in WhatsApp. Complete the UPI payment and press send — your receipt will follow.</div>
+          <button id="resetDonation" class="btn-pill-outline" type="button" style="background:transparent;font-family:inherit">Make another donation</button>
+        </div>
+      </div>
+
+      <div style="display:grid;gap:18px">
+        <div class="dark-card upi-box">
+          <div class="upi-label">Pay via UPI</div>
+          <div class="upi-qr">
+            <div class="img-slot" style="height:100%;font-size:11px;color:var(--tan-text)"><div class="img-slot-icon">📱</div>UPI QR code</div>
+          </div>
+          <div class="upi-id">sankatmochandhaam@upi</div>
+          <div class="upi-placeholder-note">(placeholder — replace with the Trust's UPI ID &amp; QR)</div>
+        </div>
+        <div class="card-lg" style="border:1px solid var(--border)">
+          <div class="bank-label">Bank transfer</div>
+          <div class="bank-details">
+            <div><strong>A/c name:</strong> Sankatmochan Dham Trust</div>
+            <div><strong>A/c no:</strong> XXXX XXXX XXXX (placeholder)</div>
+            <div><strong>IFSC:</strong> XXXXXXXX (placeholder)</div>
+            <div><strong>Bank:</strong> Branch — Garhmukteshwar, UP</div>
+          </div>
+        </div>
+        <div class="note-card">All donations are received by the Sankatmochan Dham Trust and used for mandir seva, annadaan and welfare initiatives. For 80G / receipt queries, contact the Dhaam office.</div>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/sheet-cms.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/render.js"></script>
+<script src="assets/js/forms.js"></script>
+</body>
+</html>
